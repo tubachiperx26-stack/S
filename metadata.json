@@ -1,0 +1,6 @@
+{
+  "name": "Queen",
+  "description": "মহামান্য রাজরানী সোহানার জন্য একটি কাব্যিক ও জাদুকরী নিবেদন — Queen.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@theme {
+  --font-bangla: "Noto Serif Bengali", Georgia, serif;
+  --font-display: "Cormorant Garamond", "Noto Serif Bengali", Georgia, serif;
+  --color-alabaster: #FDFBF7;
+  --color-pearl: #F8F3EC;
+  --color-blush-paper: #F3E9E2;
+  --color-ink: #1E1818;
+  --color-taupe: #6B5E5B;
+  --color-crimson: #9F1239;
+  --color-crimson-deep: #881337;
+  --color-gold: #B0823E;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #FDFBF7;
+    color: #1E1818;
+    font-family: "Noto Serif Bengali", Georgia, serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: #FDFBF7;
+    overflow-x: hidden;
+    selection-background-color: #FCE7F3;
+  }
+
+  ::selection {
+    background-color: rgba(159, 18, 57, 0.14);
+    color: #881337;
+  }
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-10px) rotate(2deg);
+  }
+}
+
+@keyframes shimmerSweep {
+  0% {
+    transform: translateX(-120%) skewX(-18deg);
+  }
+  100% {
+    transform: translateX(220%) skewX(-18deg);
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 6s ease-in-out infinite;
+}
+
+.shimmer-sweep {
+  animation: shimmerSweep 3.8s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-float-slow,
+  .shimmer-sweep {
+    animation: none;
+  }
+}
